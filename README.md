@@ -1,16 +1,26 @@
-## Hi there 👋
+# Greetings, I'm Ember167
 
-<!--
-**Ember167/Ember167** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer · TypeScript
 
-Here are some ideas to get you started:
+> DevOps engineer | Dart. Working on open source. Never far from indie games. Native Russian, learning Swedish. 🏔️ 📷
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Which languages do you speak?**
+Native Hindi, learning Slovak.
+
+**What do you work with?**
+OCaml, Rust & Linux, JavaScript & React, C, TypeScript.
+
+**What are you interested in?**
+Mostly performance, databases and distributed systems.
+
+**What do you do outside of code?**
+Never far from indie games. Usually outside when the weather cooperates.
+
+**What do you do?**
+I'm a ML engineer. Small tools, big plans. Based in Athens.
+
+_Happy coding!_
+
+---
+
+_Programs must be written for people to read. — Harold Abelson_
